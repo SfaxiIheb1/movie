@@ -1,0 +1,42 @@
+<div class="menu-container">
+  <nav class="navbar">
+    <div class="nav-left">
+      <h2>Angular App Menu</h2>
+      <span class="user-info">Welcome, {{ currentUser || 'User' }}!</span>
+    </div>
+    <div class="nav-right">
+      <button class="btn btn-logout" (click)="logout()">
+        Log Out
+      </button>
+    </div>
+  </nav>
+
+  <div class="content">
+    <div class="welcome-section">
+      <h1>Main Menu</h1>
+      <p class="version">Angular Version: 21.0.0</p>
+      
+      <div class="menu-items">
+        <div class="menu-card">
+          <h3>Dashboard</h3>
+          <p>View your analytics and reports</p>
+        </div>
+        
+        <div class="menu-card">
+          <h3>Profile</h3>
+          <p>Manage your account settings</p>
+        </div>
+        
+        <div class="menu-card">
+          <h3>Settings</h3>
+          <p>Configure application preferences</p>
+        </div>
+        
+        <div class="menu-card">
+          <h3>Help & Support</h3>
+          <p>Get assistance and documentation</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
